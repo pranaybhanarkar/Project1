@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    border-bottom: 4px solid black;
+}
+.navbar {
+    background-color: white;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center
+}
+
+.heading {
+    width: 50%;
+    gap: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.last {
+    width: 20%;
+    gap: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.but {
+    padding: 5px;
+    width: 150px;
+    color: red;
+    background-color: black;
+    border-radius: 400px;
+}
+.demon {
+    margin-top: 6%;
+    margin-left: 45%;
+    display: flex;
+}
+
+.sec {
+    margin-top: 9%;
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.fh1 {
+    font-size: 60px;
+    font-style: italic;
+}
+
+.art {
+    height: 300px;
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    padding: 5px;
+    margin-left: 30px;
+    /* border:  solid black 1px; */
+}
+
+.but1 {
+    width: 300px;
+    padding: 5px;
+    color: red;
+    background-color: black;
+    border-radius: 400px;
+}
+
+aside img {
+    width: 100%;
+    height: 300px;
+    box-shadow: 2px 2px 5px 5px black;
+    border: 2px solid black;
+}
+
+.sh1 {
+    font-size: 50px;
+    margin-left: 280px;
+    margin-top: 80px;
+}
+
+.div2 {
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.fdiv,.sdiv,.tdiv,.fdiv,.fidiv,.sdiv {
+    h2 {
+        margin-left: 80px;
+    }
+
+    p {
+        margin-top: 10px;
+    }
+}
+.but2 {
+    width: 250px;
+    padding: 8px;
+    color: red;
+    background-color: black;
+    margin-top: 50px;
+    margin-left: 630px;
+    border-radius: 400px;
+}
+
+.sec1 {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+}
+
+.art1 {
+    margin-left: 50px;
+    margin-top: 8%;
+    margin-right: 100px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+}
+.th1 {
+margin-left: 100px;
+font-style: italic;
+/* font-weight: 90%; */
+}
+
+.container img {
+    width: 230px;
+    height: 350px;
+    border: 2px solid black;
+    box-shadow: 1px 2px 2px 2px black;
+    margin-right: 20px;
+}

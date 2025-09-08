@@ -3,9 +3,15 @@
     margin: 0;
     box-sizing: border-box;
 }
-header {
-    border-bottom: 4px solid black;
+
+body {
+    background-color: white;
 }
+
+header {
+    border-bottom: 2px solid black;
+}
+
 .navbar {
     background-color: white;
     width: 100%;
@@ -20,6 +26,21 @@ header {
     gap: 20px;
     display: flex;
     justify-content: space-around;
+    align-items: center;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+}
+
+a:hover {
+    border-bottom: 1px solid black;
+}
+
+.a1 {
+    color: red;
 }
 
 .last {
@@ -29,6 +50,7 @@ header {
     justify-content: space-evenly;
 }
 
+
 .but {
     padding: 5px;
     width: 150px;
@@ -36,10 +58,16 @@ header {
     background-color: black;
     border-radius: 400px;
 }
+
 .demon {
-    margin-top: 6%;
-    margin-left: 45%;
+    width: 100vw;
+    height: 100px;
+    letter-spacing: 3px;
+    text-shadow: 3px 2px 5px gray;
     display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
 
 .sec {
@@ -52,7 +80,7 @@ header {
 
 }
 
-.fh1 {
+.art h1 {
     font-size: 60px;
     font-style: italic;
 }
@@ -77,6 +105,10 @@ header {
     border-radius: 400px;
 }
 
+.a2 {
+    color: red;
+}
+
 aside img {
     width: 100%;
     height: 300px;
@@ -91,20 +123,35 @@ aside img {
 }
 
 .div2 {
-    margin-top: 40px;
+    height: 200px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
-.fdiv,.sdiv,.tdiv,.fdiv,.fidiv,.sdiv {
-    h2 {
-        margin-left: 80px;
-    }
-
-    p {
-        margin-top: 10px;
-    }
+.fdiv {
+    padding: 10px;
+    height: 85%;
+    /* background-color: yellow; */
+    width: 15%;
 }
+
+.fdiv:hover {
+    background-color: black;
+    color: white;
+}
+
+.fdiv h2 {
+    text-align: center;
+
+}
+
+.fdiv p {
+    margin-top: 10px;
+    padding-left: 5px;
+
+}
+
 .but2 {
     width: 250px;
     padding: 8px;
@@ -113,6 +160,10 @@ aside img {
     margin-top: 50px;
     margin-left: 630px;
     border-radius: 400px;
+}
+
+.a3 {
+    color: red;
 }
 
 .sec1 {
@@ -134,10 +185,15 @@ aside img {
     align-items: center;
     margin-top: 20px;
 }
-.th1 {
-margin-left: 100px;
-font-style: italic;
-/* font-weight: 90%; */
+
+.art1 h1 {
+    font-size: 30px;
+    margin-left: 15%;
+    font-style: italic;
+}
+
+.art1 p {
+    margin-top: 10px;
 }
 
 .container img {
@@ -146,4 +202,122 @@ font-style: italic;
     border: 2px solid black;
     box-shadow: 1px 2px 2px 2px black;
     margin-right: 20px;
+}
+
+#sec2 {
+    margin-top: 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.circle {
+    /* display: flex; */
+    width: 50%;
+}
+
+.circle img {
+    width: 50%;
+    border-radius: 50%;
+}
+
+.art2 h1 {
+    font-size: 30px;
+}
+
+#sec3 {
+    height: 100%;
+    margin-top: 50px;
+    padding: 60px;
+    background-color: yellow;
+    text-align: center;
+}
+
+#sec3 h1 {
+    font-size: 30px;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+#sec3 a {
+    text-decoration: underline;
+}
+
+.div3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20%;
+    margin: auto;
+    margin-top: 6%;
+}
+
+.sdiv {
+    font-size: 30px;
+    font-weight: bolder;
+}
+
+.sdiv p {
+    font-size: 15px;
+    font-style: normal;
+}
+
+.Blackbox {
+    border-radius: 20px;
+    margin: 100px;
+    margin-top: 30px;
+    background-color: black;
+    text-align: center;
+    padding: 70px;
+}
+
+.Blackbox h1 {
+    font-size: 30px;
+    color: red;
+}
+
+.Blackbox p {
+    color: white;
+    font-style: normal;
+}
+
+.Blackbox a {
+    margin-top: 10px;
+    color: white;
+    text-decoration: underline;
+    display: block;
+}
+
+.Blackbox button {
+    margin-top: 20px;
+    padding: 10px;
+    color: white;
+    background-color: red;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 25px;
+}
+
+footer {
+    background-color: #0a0a3c;
+    /* Dark navy/black */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    margin-top: 10px;
+    color: white;
 }
